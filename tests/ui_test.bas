@@ -1,0 +1,7 @@
+10 FOR X=0 TO 1 : FOR Y=0 TO 2
+20 PRINT "X="; X, "Y="; Y; "  ";
+30 NEXT Y : NEXT X
+40 PRINT "" : PRINT "DONE"
+LIST
+RUN
+BYE
